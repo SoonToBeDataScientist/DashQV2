@@ -1,6 +1,6 @@
 {
-  "ts": "2026-11-27T18:50:16.361483+00:00",
-  "session": "2026-11-27",
+  "ts": "2026-11-30T22:21:40.655923+00:00",
+  "session": "2026-11-30",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -20,23 +20,39 @@
   ],
   "genome": "G4-0",
   "signals": {
-    "ANTM.JK": -0.0789,
-    "ASII.JK": -0.0822,
-    "BBCA.JK": -0.3311,
-    "BBNI.JK": -0.1863,
-    "BBRI.JK": -0.1364,
-    "BMRI.JK": -0.1181,
-    "EXCL.JK": -0.0445,
-    "ICBP.JK": -0.3233,
-    "INDF.JK": -0.1362,
-    "KLBF.JK": -0.3305,
-    "PGAS.JK": -0.3589,
+    "ANTM.JK": -0.1736,
+    "ASII.JK": -0.3463,
+    "BBCA.JK": -0.3167,
+    "BBNI.JK": -0.2369,
+    "BBRI.JK": -0.1179,
+    "BMRI.JK": -0.2795,
+    "EXCL.JK": 0.0,
+    "ICBP.JK": -0.3398,
+    "INDF.JK": -0.2593,
+    "KLBF.JK": -0.3567,
+    "PGAS.JK": -0.1973,
     "SMGR.JK": -0.0,
-    "TLKM.JK": 0.1133,
-    "UNTR.JK": -0.1041,
-    "UNVR.JK": -0.2264
+    "TLKM.JK": 0.0,
+    "UNTR.JK": -0.1544,
+    "UNVR.JK": -0.303
   },
-  "tradable": [],
+  "tradable": [
+    "BBRI.JK",
+    "BMRI.JK",
+    "BBNI.JK",
+    "TLKM.JK",
+    "ASII.JK",
+    "UNVR.JK",
+    "ICBP.JK",
+    "KLBF.JK",
+    "SMGR.JK",
+    "ANTM.JK",
+    "PGAS.JK",
+    "INDF.JK",
+    "UNTR.JK",
+    "EXCL.JK",
+    "BBCA.JK"
+  ],
   "book": {
     "sizing": "equal",
     "target_vol": null,
@@ -54,20 +70,19 @@
       "KLBF.JK": 0.0,
       "PGAS.JK": 0.0,
       "SMGR.JK": -0.0,
-      "TLKM.JK": 0.01133,
+      "TLKM.JK": 0.0,
       "UNTR.JK": 0.0,
       "UNVR.JK": 0.0
     },
-    "gross": 0.0113,
-    "base_gross": 0.0113,
-    "scale": 1.0,
-    "expected_vol": 0.0066,
+    "gross": 0.0,
+    "base_gross": 0.0,
+    "scale": null,
+    "expected_vol": 0.0,
     "mode": "ml"
   },
   "data_health": {
     "issues": [],
     "sources": {
-      "BBCA.JK": "yfinance+cache",
       "BBRI.JK": "yfinance+cache",
       "BMRI.JK": "yfinance+cache",
       "BBNI.JK": "yfinance+cache",
@@ -80,16 +95,17 @@
       "ANTM.JK": "yfinance+cache",
       "PGAS.JK": "yfinance+cache",
       "INDF.JK": "yfinance+cache",
+      "UNTR.JK": "yfinance+cache",
       "EXCL.JK": "yfinance+cache",
-      "UNTR.JK": "yfinance"
+      "BBCA.JK": "yfinance"
     }
   },
   "sentiment_days": 0,
   "regime": {
-    "vix": 26.8,
-    "vix_z": 1.69,
-    "spy_ret21": -0.0533,
-    "usdidr": 18375.0,
-    "usdidr_chg5": 0.0066
+    "vix": 23.81,
+    "vix_z": 1.04,
+    "spy_ret21": -0.0302,
+    "usdidr": 18283.0,
+    "usdidr_chg5": -0.0002
   }
 }
