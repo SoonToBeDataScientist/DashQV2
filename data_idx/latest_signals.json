@@ -1,6 +1,6 @@
 {
-  "ts": "2026-11-30T22:21:40.655923+00:00",
-  "session": "2026-11-30",
+  "ts": "2026-12-02T06:47:19.114153+00:00",
+  "session": "2026-12-02",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -20,39 +20,23 @@
   ],
   "genome": "G4-0",
   "signals": {
-    "ANTM.JK": -0.1736,
-    "ASII.JK": -0.3463,
-    "BBCA.JK": -0.3167,
-    "BBNI.JK": -0.2369,
-    "BBRI.JK": -0.1179,
-    "BMRI.JK": -0.2795,
-    "EXCL.JK": 0.0,
-    "ICBP.JK": -0.3398,
-    "INDF.JK": -0.2593,
-    "KLBF.JK": -0.3567,
-    "PGAS.JK": -0.1973,
+    "ANTM.JK": -0.2466,
+    "ASII.JK": -0.3961,
+    "BBCA.JK": -0.3745,
+    "BBNI.JK": -0.1928,
+    "BBRI.JK": -0.049,
+    "BMRI.JK": -0.1969,
+    "EXCL.JK": -0.1124,
+    "ICBP.JK": -0.3194,
+    "INDF.JK": -0.2476,
+    "KLBF.JK": -0.1644,
+    "PGAS.JK": -0.1579,
     "SMGR.JK": -0.0,
-    "TLKM.JK": 0.0,
-    "UNTR.JK": -0.1544,
-    "UNVR.JK": -0.303
+    "TLKM.JK": -0.0282,
+    "UNTR.JK": -0.1493,
+    "UNVR.JK": -0.287
   },
-  "tradable": [
-    "BBRI.JK",
-    "BMRI.JK",
-    "BBNI.JK",
-    "TLKM.JK",
-    "ASII.JK",
-    "UNVR.JK",
-    "ICBP.JK",
-    "KLBF.JK",
-    "SMGR.JK",
-    "ANTM.JK",
-    "PGAS.JK",
-    "INDF.JK",
-    "UNTR.JK",
-    "EXCL.JK",
-    "BBCA.JK"
-  ],
+  "tradable": [],
   "book": {
     "sizing": "equal",
     "target_vol": null,
@@ -83,6 +67,7 @@
   "data_health": {
     "issues": [],
     "sources": {
+      "BBCA.JK": "yfinance+cache",
       "BBRI.JK": "yfinance+cache",
       "BMRI.JK": "yfinance+cache",
       "BBNI.JK": "yfinance+cache",
@@ -96,16 +81,15 @@
       "PGAS.JK": "yfinance+cache",
       "INDF.JK": "yfinance+cache",
       "UNTR.JK": "yfinance+cache",
-      "EXCL.JK": "yfinance+cache",
-      "BBCA.JK": "yfinance"
+      "EXCL.JK": "yfinance+cache"
     }
   },
   "sentiment_days": 0,
   "regime": {
-    "vix": 23.81,
-    "vix_z": 1.04,
-    "spy_ret21": -0.0302,
-    "usdidr": 18283.0,
-    "usdidr_chg5": -0.0002
+    "vix": 21.96,
+    "vix_z": 0.6,
+    "spy_ret21": -0.0203,
+    "usdidr": 18395.0,
+    "usdidr_chg5": 0.0099
   }
 }
