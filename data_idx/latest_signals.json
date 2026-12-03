@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-02T09:26:26.699458+00:00",
-  "session": "2026-12-02",
+  "ts": "2026-12-03T11:17:19.067710+00:00",
+  "session": "2026-12-03",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -20,21 +20,21 @@
   ],
   "genome": "G4-11",
   "signals": {
-    "ANTM.JK": -0.1249,
-    "ASII.JK": -0.1395,
-    "BBCA.JK": -0.1366,
-    "BBNI.JK": -0.117,
-    "BBRI.JK": -0.121,
-    "BMRI.JK": -0.1233,
-    "EXCL.JK": -0.0535,
-    "ICBP.JK": -0.1118,
-    "INDF.JK": -0.121,
-    "KLBF.JK": -0.1084,
-    "PGAS.JK": -0.1125,
-    "SMGR.JK": -0.1349,
-    "TLKM.JK": -0.1375,
-    "UNTR.JK": -0.121,
-    "UNVR.JK": -0.117
+    "ANTM.JK": -0.0069,
+    "ASII.JK": -0.0378,
+    "BBCA.JK": -0.0166,
+    "BBNI.JK": -0.0177,
+    "BBRI.JK": -0.0181,
+    "BMRI.JK": -0.0108,
+    "EXCL.JK": -0.0417,
+    "ICBP.JK": -0.0141,
+    "INDF.JK": -0.0177,
+    "KLBF.JK": -0.0118,
+    "PGAS.JK": -0.0254,
+    "SMGR.JK": -0.0298,
+    "TLKM.JK": -0.0434,
+    "UNTR.JK": -0.0104,
+    "UNVR.JK": -0.0145
   },
   "tradable": [
     "BBCA.JK",
@@ -102,10 +102,10 @@
   },
   "sentiment_days": 0,
   "regime": {
-    "vix": 21.96,
-    "vix_z": 0.6,
-    "spy_ret21": -0.0203,
-    "usdidr": 18395.0,
-    "usdidr_chg5": 0.0099
+    "vix": 19.26,
+    "vix_z": 0.02,
+    "spy_ret21": -0.0364,
+    "usdidr": 18410.0,
+    "usdidr_chg5": 0.0092
   }
 }
