@@ -65,6 +65,31 @@ def test_closes_round_trip_rebuilds_the_verdict_from_the_journal_alone():
     assert live["level"] in ("evidence", "strong", "hint"), live["level"]
 
 
+def test_log_closes_fills_gaps_adds_new_symbols_and_corrects_partial_days():
+    idx = pd.bdate_range("2026-11-02", "2026-11-13")
+    rng = np.random.default_rng(3)
+    full = pd.DataFrame(100 + np.cumsum(rng.normal(0, 1, (len(idx), 3)), axis=0), index=idx, columns=["AAA", "BBB", "CCC"])
+    tmp = tempfile.mkdtemp(); jp = os.path.join(tmp, "journal.db"); journal._conn(jp).close()
+    today = "2026-11-14"
+    # day 1: only AAA and CCC were available for the last date (a crypto-like symbol is ahead of a stock-like one)
+    first = full.copy(); first.loc[idx[-1], "BBB"] = np.nan
+    assert P.log_closes(jp, {c: pd.DataFrame({"close": first[c]}) for c in first}, today=today) == len(idx)
+    # day 2: BBB's missing close arrives, a new symbol DDD appears with history, CCC's last value is corrected
+    full["DDD"] = 50 + np.cumsum(rng.normal(0, 1, len(idx)))
+    fixed = full.copy(); fixed.loc[idx[-1], "CCC"] += 1.0
+    n = P.log_closes(jp, {c: pd.DataFrame({"close": fixed[c]}) for c in fixed}, today=today)
+    assert n == len(idx), n                                          # DDD has a value on every date
+    back = ev.closes_from_journal(journal.read(jp, limit=10000))
+    assert list(back.columns) == ["AAA", "BBB", "CCC", "DDD"] and back.notna().all().all()
+    assert abs(back.loc[idx[-1], "BBB"] - full.loc[idx[-1], "BBB"]) < 1e-3
+    assert abs(back.loc[idx[-1], "CCC"] - fixed.loc[idx[-1], "CCC"]) < 1e-3     # the correction won
+    assert P.log_closes(jp, {c: pd.DataFrame({"close": fixed[c]}) for c in fixed}, today=today) == 0   # nothing left to do
+    # a day still in progress (today) is never journaled
+    grown = fixed.copy(); grown.loc[pd.Timestamp("2026-11-14")] = 1.0
+    assert P.log_closes(jp, {c: pd.DataFrame({"close": grown[c]}) for c in grown}, today="2026-11-14") == 0
+    assert P.log_closes(jp, {c: pd.DataFrame({"close": grown[c]}) for c in grown}, today="2026-11-15") == 1
+
+
 def test_lab_writer_keeps_live_verdict():
     tmp, jp, _ = run(0.3, 3)
     P._write_evidence(SimpleNamespace(data_dir=tmp), "lab", {"level": "hint", "asof": "2026-11-01"})

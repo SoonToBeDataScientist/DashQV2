@@ -175,19 +175,29 @@ def _write_evidence(s, key: str, brief: dict):
     json.dump(cur, open(path, "w"), indent=2, default=str)
 
 
-def log_closes(jpath: str, bars: dict, keep_days: int = 300):
-    """Journal the daily closes the day's decisions were made on (only dates not logged before; the
-    first run logs the last `keep_days`). Signals are already in the journal; with the prices next to
-    them the live record can be re-scored from the repo alone, without market-data keys."""
+def log_closes(jpath: str, bars: dict, keep_days: int = 300, today=None):
+    """Journal the daily closes the day's decisions were made on, so the live record can be re-scored
+    from the repo alone, without market-data keys. Works cell by cell (date x symbol): it logs what the
+    journal is missing -- including symbols added to the universe later and stocks whose bar was not out
+    yet when a crypto-only date was first logged -- and re-logs a cell whose price has since been
+    corrected (later events win). Dates from today (UTC) on are skipped: a day still in progress has no
+    close yet, only a partial bar. Returns how many dates were written."""
     try:
         px = pd.DataFrame({k: v["close"] for k, v in bars.items()}).sort_index()
         px.index = pd.DatetimeIndex(px.index).tz_localize(None) if px.index.tz is not None else px.index
+        cutoff = pd.Timestamp(today if today is not None else pd.Timestamp.now("UTC")).tz_localize(None).normalize()
+        px = px[px.index < cutoff].iloc[-keep_days:]
         done = evidence.closes_from_journal(journal.read(jpath, "closes", 5000))
-        last = done.index.max() if len(done) else None
-        new = px.iloc[-keep_days:] if last is None else px[px.index > last]
+        if len(done):
+            old = done.reindex(index=px.index, columns=px.columns)
+            same = (old - px).abs() <= 1e-6 * px.abs().clip(lower=1e-9)
+            new = px.where(px.notna() & ~same)
+        else:
+            new = px
+        new = new.dropna(how="all")
         if new.empty:
             return 0
-        payload = {f"{d:%Y-%m-%d}": {k: (round(float(v), 6) if v == v else None) for k, v in row.items()}
+        payload = {f"{d:%Y-%m-%d}": {k: round(float(v), 6) for k, v in row.items() if v == v}
                    for d, row in new.iterrows()}
         journal.log(jpath, "closes", {"closes": payload})
         return len(payload)
