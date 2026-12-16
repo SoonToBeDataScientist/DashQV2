@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T04:15:16.287887+00:00",
+  "ts": "2026-12-16T05:14:18.674672+00:00",
   "session": "2026-12-16",
   "symbols": [
     "BBCA.JK",
@@ -23,7 +23,7 @@
     "ANTM.JK": 0.0,
     "ASII.JK": 0.0,
     "BBCA.JK": 0.0,
-    "BBNI.JK": 0.0676,
+    "BBNI.JK": 0.0741,
     "BBRI.JK": 0.0,
     "BMRI.JK": -0.0,
     "EXCL.JK": 0.0,
@@ -45,7 +45,7 @@
       "ANTM.JK": 0.0,
       "ASII.JK": 0.0,
       "BBCA.JK": 0.0,
-      "BBNI.JK": 0.00451,
+      "BBNI.JK": 0.00494,
       "BBRI.JK": 0.0,
       "BMRI.JK": -0.0,
       "EXCL.JK": 0.0,
@@ -58,10 +58,10 @@
       "UNTR.JK": -0.0,
       "UNVR.JK": 0.0
     },
-    "gross": 0.0045,
-    "base_gross": 0.0045,
+    "gross": 0.0049,
+    "base_gross": 0.0049,
     "scale": 1.0,
-    "expected_vol": 0.0019,
+    "expected_vol": 0.0021,
     "mode": "ml"
   },
   "data_health": {
@@ -89,7 +89,7 @@
     "vix": 24.61,
     "vix_z": 0.95,
     "spy_ret21": -0.0478,
-    "usdidr": 18412.0,
+    "usdidr": 18413.0,
     "usdidr_chg5": 0.0018
   }
 }
