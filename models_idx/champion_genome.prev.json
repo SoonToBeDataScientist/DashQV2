@@ -1,18 +1,21 @@
 {
-  "name": "G4-0",
-  "model_type": "lgbm",
+  "name": "G4-11",
+  "model_type": "rf",
   "feature_groups": [
-    "volatility"
+    "momentum",
+    "volatility",
+    "econ",
+    "trend"
   ],
-  "use_macro": false,
+  "use_macro": true,
   "use_sentiment": false,
   "horizon": 5,
-  "train_window": 252,
-  "retrain_every": 42,
-  "smooth": 2,
-  "entry": 0.139,
-  "max_leverage": 1.5,
-  "n_estimators": 150,
-  "learning_rate": 0.05,
+  "train_window": 378,
+  "retrain_every": 21,
+  "smooth": 1,
+  "entry": 0.13819248130658532,
+  "max_leverage": 1.0,
+  "n_estimators": 300,
+  "learning_rate": 0.1,
   "max_depth": 3
 }
