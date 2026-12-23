@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-22T16:38:01.725115+00:00",
-  "session": "2026-12-22",
+  "ts": "2026-12-23T16:28:44.143651+00:00",
+  "session": "2026-12-23",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -21,37 +21,37 @@
   "genome": "G4-0",
   "signals": {
     "ANTM.JK": -0.0,
-    "ASII.JK": -0.0535,
-    "BBCA.JK": -0.0709,
-    "BBNI.JK": -0.0157,
-    "BBRI.JK": -0.0793,
-    "BMRI.JK": -0.0913,
-    "EXCL.JK": -0.079,
-    "ICBP.JK": -0.0624,
-    "INDF.JK": -0.0598,
-    "KLBF.JK": -0.0582,
-    "PGAS.JK": -0.0662,
-    "SMGR.JK": 0.0005,
-    "TLKM.JK": -0.1651,
-    "UNTR.JK": -0.101,
-    "UNVR.JK": -0.0
+    "ASII.JK": -0.0346,
+    "BBCA.JK": -0.0494,
+    "BBNI.JK": -0.0,
+    "BBRI.JK": -0.0589,
+    "BMRI.JK": -0.098,
+    "EXCL.JK": -0.0383,
+    "ICBP.JK": -0.0247,
+    "INDF.JK": -0.0247,
+    "KLBF.JK": -0.0234,
+    "PGAS.JK": -0.0183,
+    "SMGR.JK": 0.046,
+    "TLKM.JK": -0.128,
+    "UNTR.JK": -0.0531,
+    "UNVR.JK": 0.0
   },
   "tradable": [
+    "BBCA.JK",
     "BBRI.JK",
     "BMRI.JK",
     "BBNI.JK",
     "TLKM.JK",
     "ASII.JK",
+    "UNVR.JK",
     "ICBP.JK",
     "KLBF.JK",
     "SMGR.JK",
     "ANTM.JK",
     "PGAS.JK",
     "INDF.JK",
-    "EXCL.JK",
-    "BBCA.JK",
-    "UNVR.JK",
-    "UNTR.JK"
+    "UNTR.JK",
+    "EXCL.JK"
   ],
   "book": {
     "sizing": "equal",
@@ -61,7 +61,7 @@
       "ANTM.JK": -0.0,
       "ASII.JK": 0.0,
       "BBCA.JK": 0.0,
-      "BBNI.JK": 0.0,
+      "BBNI.JK": -0.0,
       "BBRI.JK": 0.0,
       "BMRI.JK": 0.0,
       "EXCL.JK": 0.0,
@@ -69,43 +69,43 @@
       "INDF.JK": 0.0,
       "KLBF.JK": 0.0,
       "PGAS.JK": 0.0,
-      "SMGR.JK": 3e-05,
+      "SMGR.JK": 0.00307,
       "TLKM.JK": 0.0,
       "UNTR.JK": 0.0,
-      "UNVR.JK": -0.0
+      "UNVR.JK": 0.0
     },
-    "gross": 0.0,
-    "base_gross": 0.0,
+    "gross": 0.0031,
+    "base_gross": 0.0031,
     "scale": 1.0,
-    "expected_vol": 0.0,
+    "expected_vol": 0.0017,
     "mode": "ml"
   },
   "data_health": {
     "issues": [],
     "sources": {
+      "BBCA.JK": "yfinance+cache",
       "BBRI.JK": "yfinance+cache",
       "BMRI.JK": "yfinance+cache",
       "BBNI.JK": "yfinance+cache",
       "TLKM.JK": "yfinance+cache",
       "ASII.JK": "yfinance+cache",
+      "UNVR.JK": "yfinance+cache",
       "ICBP.JK": "yfinance+cache",
       "KLBF.JK": "yfinance+cache",
       "SMGR.JK": "yfinance+cache",
       "ANTM.JK": "yfinance+cache",
       "PGAS.JK": "yfinance+cache",
       "INDF.JK": "yfinance+cache",
-      "EXCL.JK": "yfinance+cache",
-      "BBCA.JK": "yfinance",
-      "UNVR.JK": "yfinance",
-      "UNTR.JK": "yfinance"
+      "UNTR.JK": "yfinance+cache",
+      "EXCL.JK": "yfinance+cache"
     }
   },
   "sentiment_days": 0,
   "regime": {
-    "vix": 17.0,
-    "vix_z": -0.79,
-    "spy_ret21": 0.0089,
-    "usdidr": 18440.0,
-    "usdidr_chg5": 0.0018
+    "vix": 17.35,
+    "vix_z": -0.72,
+    "spy_ret21": 0.0181,
+    "usdidr": 18442.0,
+    "usdidr_chg5": 0.0022
   }
 }
