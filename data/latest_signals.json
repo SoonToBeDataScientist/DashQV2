@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-25T01:41:54.162238+00:00",
-  "session": "2026-12-24",
+  "ts": "2026-12-26T01:36:21.310066+00:00",
+  "session": "2026-12-25",
   "symbols": [
     "AAPL",
     "MSFT",
@@ -37,10 +37,10 @@
   "signals": {
     "AAPL": 0.0,
     "AMZN": 0.0,
-    "BTC/USD": 0.0,
+    "BTC/USD": 0.075,
     "EEM": 0.0,
     "EFA": 0.0,
-    "ETH/USD": 0.0,
+    "ETH/USD": 0.075,
     "GLD": 0.0,
     "GOOGL": 0.0,
     "HYG": 0.0,
@@ -67,34 +67,6 @@
     "XOM": 0.0
   },
   "tradable": [
-    "AAPL",
-    "MSFT",
-    "NVDA",
-    "SPY",
-    "QQQ",
-    "IWM",
-    "EFA",
-    "EEM",
-    "XLE",
-    "XLF",
-    "XLV",
-    "XLU",
-    "XLP",
-    "XLY",
-    "TLT",
-    "IEF",
-    "HYG",
-    "GLD",
-    "SLV",
-    "VNQ",
-    "AMZN",
-    "GOOGL",
-    "META",
-    "TSLA",
-    "JPM",
-    "XOM",
-    "JNJ",
-    "WMT",
     "BTC/USD",
     "ETH/USD"
   ],
@@ -105,10 +77,10 @@
     "weights": {
       "AAPL": 0.0,
       "AMZN": 0.0,
-      "BTC/USD": 0.0,
+      "BTC/USD": 0.00625,
       "EEM": 0.0,
       "EFA": 0.0,
-      "ETH/USD": 0.0,
+      "ETH/USD": 0.00625,
       "GLD": 0.0,
       "GOOGL": 0.0,
       "HYG": 0.0,
@@ -134,10 +106,10 @@
       "XLY": 0.0,
       "XOM": 0.0
     },
-    "gross": 0.0,
-    "base_gross": 0.0,
-    "scale": null,
-    "expected_vol": 0.0,
+    "gross": 0.0125,
+    "base_gross": 0.0025,
+    "scale": 5.0,
+    "expected_vol": 0.0071,
     "mode": "ml"
   },
   "data_health": {
@@ -175,12 +147,12 @@
       "ETH/USD": "alpaca"
     }
   },
-  "sentiment_days": 1541,
+  "sentiment_days": 1542,
   "regime": {
     "vix": 15.68,
     "vix_z": -1.09,
-    "spy_ret21": 0.0281,
-    "usdidr": 18347.0,
-    "usdidr_chg5": -0.0044
+    "spy_ret21": 0.0362,
+    "usdidr": 18449.0,
+    "usdidr_chg5": 0.0027
   }
 }
