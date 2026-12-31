@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-30T16:56:38.438289+00:00",
-  "session": "2026-12-30",
+  "ts": "2026-12-31T17:06:12.394576+00:00",
+  "session": "2026-12-31",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -22,37 +22,21 @@
   "signals": {
     "ANTM.JK": 0.0,
     "ASII.JK": -0.0,
-    "BBCA.JK": -0.0849,
+    "BBCA.JK": -0.0751,
     "BBNI.JK": -0.0,
-    "BBRI.JK": -0.1643,
-    "BMRI.JK": -0.1635,
-    "EXCL.JK": -0.0994,
+    "BBRI.JK": -0.1425,
+    "BMRI.JK": -0.1418,
+    "EXCL.JK": -0.0842,
     "ICBP.JK": -0.0,
     "INDF.JK": -0.0,
-    "KLBF.JK": -0.0607,
+    "KLBF.JK": -0.0516,
     "PGAS.JK": -0.0,
-    "SMGR.JK": 0.1159,
-    "TLKM.JK": -0.1682,
+    "SMGR.JK": 0.113,
+    "TLKM.JK": -0.1391,
     "UNTR.JK": -0.0,
     "UNVR.JK": 0.0
   },
-  "tradable": [
-    "BBCA.JK",
-    "BBRI.JK",
-    "BMRI.JK",
-    "BBNI.JK",
-    "TLKM.JK",
-    "ASII.JK",
-    "UNVR.JK",
-    "ICBP.JK",
-    "KLBF.JK",
-    "SMGR.JK",
-    "ANTM.JK",
-    "PGAS.JK",
-    "INDF.JK",
-    "UNTR.JK",
-    "EXCL.JK"
-  ],
+  "tradable": [],
   "book": {
     "sizing": "equal",
     "target_vol": null,
@@ -69,15 +53,15 @@
       "INDF.JK": -0.0,
       "KLBF.JK": 0.0,
       "PGAS.JK": -0.0,
-      "SMGR.JK": 0.00773,
+      "SMGR.JK": 0.00753,
       "TLKM.JK": 0.0,
       "UNTR.JK": -0.0,
       "UNVR.JK": 0.0
     },
-    "gross": 0.0077,
-    "base_gross": 0.0077,
+    "gross": 0.0075,
+    "base_gross": 0.0075,
     "scale": 1.0,
-    "expected_vol": 0.0041,
+    "expected_vol": 0.004,
     "mode": "ml"
   },
   "data_health": {
@@ -102,10 +86,10 @@
   },
   "sentiment_days": 0,
   "regime": {
-    "vix": 15.55,
-    "vix_z": -1.12,
-    "spy_ret21": 0.0016,
-    "usdidr": 18458.0,
-    "usdidr_chg5": 0.0043
+    "vix": 16.82,
+    "vix_z": -0.85,
+    "spy_ret21": -0.0209,
+    "usdidr": 18491.0,
+    "usdidr_chg5": 0.0049
   }
 }
