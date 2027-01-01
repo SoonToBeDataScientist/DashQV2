@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-31T17:06:12.394576+00:00",
-  "session": "2026-12-31",
+  "ts": "2027-01-01T17:16:24.893469+00:00",
+  "session": "2027-01-01",
   "symbols": [
     "BBCA.JK",
     "BBRI.JK",
@@ -22,17 +22,17 @@
   "signals": {
     "ANTM.JK": 0.0,
     "ASII.JK": -0.0,
-    "BBCA.JK": -0.0751,
+    "BBCA.JK": -0.0756,
     "BBNI.JK": -0.0,
-    "BBRI.JK": -0.1425,
-    "BMRI.JK": -0.1418,
-    "EXCL.JK": -0.0842,
+    "BBRI.JK": -0.143,
+    "BMRI.JK": -0.1423,
+    "EXCL.JK": -0.0848,
     "ICBP.JK": -0.0,
     "INDF.JK": -0.0,
     "KLBF.JK": -0.0516,
     "PGAS.JK": -0.0,
     "SMGR.JK": 0.113,
-    "TLKM.JK": -0.1391,
+    "TLKM.JK": -0.1396,
     "UNTR.JK": -0.0,
     "UNVR.JK": 0.0
   },
@@ -87,9 +87,9 @@
   "sentiment_days": 0,
   "regime": {
     "vix": 16.82,
-    "vix_z": -0.85,
-    "spy_ret21": -0.0209,
-    "usdidr": 18491.0,
-    "usdidr_chg5": 0.0049
+    "vix_z": -0.86,
+    "spy_ret21": -0.0177,
+    "usdidr": 18418.0,
+    "usdidr_chg5": -0.0017
   }
 }
