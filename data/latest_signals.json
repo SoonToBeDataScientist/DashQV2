@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-31T01:53:38.917040+00:00",
-  "session": "2026-12-30",
+  "ts": "2027-01-01T02:03:39.627273+00:00",
+  "session": "2026-12-31",
   "symbols": [
     "AAPL",
     "MSFT",
@@ -175,12 +175,12 @@
       "ETH/USD": "alpaca"
     }
   },
-  "sentiment_days": 1547,
+  "sentiment_days": 1548,
   "regime": {
-    "vix": 15.55,
-    "vix_z": -1.12,
-    "spy_ret21": 0.0078,
-    "usdidr": 18473.0,
-    "usdidr_chg5": 0.0051
+    "vix": 16.82,
+    "vix_z": -0.85,
+    "spy_ret21": -0.0096,
+    "usdidr": 18478.0,
+    "usdidr_chg5": 0.0042
   }
 }
